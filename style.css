@@ -1,0 +1,756 @@
+/* =========================================================
+   GOOGLE FONT
+========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f5f7fb;
+    color: #333;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+========================================================= */
+
+main,
+header,
+footer {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+header {
+    text-align: center;
+    padding: 55px 0 30px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #666;
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+
+/* =========================================================
+   PROFILE IMAGE
+========================================================= */
+
+.profile-image {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    margin-bottom: 30px;
+    transition: 0.3s ease;
+}
+
+.profile-image:hover {
+    transform: scale(1.04);
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+nav {
+    margin-top: 10px;
+}
+
+nav p {
+    margin-bottom: 0;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #1e3a8a;
+    font-weight: 600;
+    margin: 5px 10px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #2563eb;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   HORIZONTAL LINE
+========================================================= */
+
+hr {
+    border: none;
+    height: 1px;
+    background: #ddd;
+    margin: 35px auto;
+}
+
+
+/* =========================================================
+   SECTIONS
+========================================================= */
+
+section {
+    background: #ffffff;
+    margin: 30px 0;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
+}
+
+section:hover {
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.09);
+}
+
+
+/* =========================================================
+   SECTION TITLE
+========================================================= */
+
+section h2 {
+    color: #1e3a8a;
+    font-size: 1.7rem;
+    margin-bottom: 18px;
+    border-left: 5px solid #2563eb;
+    padding-left: 13px;
+}
+
+section p {
+    margin-bottom: 10px;
+}
+
+
+/* =========================================================
+   LINKS
+========================================================= */
+
+a {
+    color: #2563eb;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: #1d4ed8;
+}
+
+
+/* =========================================================
+   LIST
+========================================================= */
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+
+/* =========================================================
+   CERTIFICATES
+========================================================= */
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+/* Certificate Card */
+
+.certificate-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.certificate-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Certificate Image */
+
+.certificate-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* Certificate Title */
+
+.certificate-card h3 {
+    color: #1e3a8a;
+    font-size: 1.1rem;
+    margin: 18px 15px 5px;
+}
+
+/* Certificate Description */
+
+.certificate-card p {
+    color: #666;
+    font-size: 0.9rem;
+    margin: 0 15px 20px;
+}
+
+
+/* =========================================================
+   FAVORITE SONGS
+========================================================= */
+
+.section-description {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Song Grid */
+
+.song-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+/* Song Card */
+
+.song-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
+}
+
+.song-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Album Image */
+
+.song-card > img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* Song Information */
+
+.song-info {
+    padding: 20px;
+}
+
+.song-info h3 {
+    color: #1e3a8a;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.song-info p {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+/* Audio Player */
+
+.song-info audio {
+    width: 100%;
+    height: 40px;
+    display: block;
+}
+
+
+/* =========================================================
+   HOBBIES
+========================================================= */
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+/* Hobby Card */
+
+.hobby-card {
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 30px 25px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.hobby-card:hover {
+    transform: translateY(-6px);
+    background: #ffffff;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* Hobby Icon */
+
+.hobby-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+/* Hobby Title */
+
+.hobby-card h3 {
+    color: #1e3a8a;
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+}
+
+/* Hobby Description */
+
+.hobby-card p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   SKILLS
+========================================================= */
+
+#skills ul {
+    list-style-type: none;
+    padding-left: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+#skills li {
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin: 0;
+    font-weight: 500;
+    color: #374151;
+    transition: 0.3s ease;
+}
+
+#skills li:hover {
+    background: #eff6ff;
+    border-color: #93c5fd;
+    color: #1e3a8a;
+    transform: translateX(4px);
+}
+
+
+/* =========================================================
+   PROJECTS
+========================================================= */
+
+#projects ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+#projects li {
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+#projects li:hover {
+    background: #eff6ff;
+    transform: translateX(5px);
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+/* Contact Card Base */
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    padding: 18px 20px;
+    border-radius: 14px;
+    text-decoration: none;
+    color: #333;
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Icon Container & SVG styling */
+
+.contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 16px;
+    color: #1e3a8a;
+    transition: color 0.3s ease;
+}
+
+.contact-icon svg {
+    display: block;
+}
+
+/* Contact Details */
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #6b7280;
+}
+
+.contact-value {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin-top: 2px;
+    word-break: break-word;
+}
+
+/* Hover Accent Styles for Platforms */
+
+.email-card:hover {
+    border-color: #ea4335;
+    background: #fef5f5;
+}
+
+.email-card:hover .contact-icon {
+    color: #ea4335;
+}
+
+.instagram-card:hover {
+    border-color: #e1306c;
+    background: #fdf2f6;
+}
+
+.instagram-card:hover .contact-icon {
+    color: #e1306c;
+}
+
+.whatsapp-card:hover {
+    border-color: #25d366;
+    background: #f0fbf4;
+}
+
+.whatsapp-card:hover .contact-icon {
+    color: #25d366;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+    text-align: center;
+    color: #777;
+    padding: 30px 0 40px;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+========================================================= */
+
+@media (max-width: 768px) {
+
+    main,
+    header,
+    footer {
+        width: 92%;
+    }
+
+
+    /* Header */
+
+    header {
+        padding-top: 40px;
+    }
+
+    header h1 {
+        font-size: 2.1rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+
+    /* Profile */
+
+    .profile-image {
+        width: 180px;
+        height: 180px;
+    }
+
+
+    /* Navigation */
+
+    nav p {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+
+    /* Sections */
+
+    section {
+        padding: 25px;
+        margin: 25px 0;
+    }
+
+    section h2 {
+        font-size: 1.45rem;
+    }
+
+
+    /* Certificates */
+
+    .certificate-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Songs */
+
+    .song-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Hobbies */
+
+    .hobby-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Skills */
+
+    #skills ul {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Images */
+
+    .certificate-card img {
+        height: 240px;
+    }
+
+    .song-card > img {
+        height: 250px;
+    }
+
+
+    /* Contact Mobile/Tablet Adjustment */
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+    main,
+    header,
+    footer {
+        width: 94%;
+    }
+
+
+    /* Header */
+
+    header {
+        padding-top: 30px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+        line-height: 1.3;
+    }
+
+    header p {
+        font-size: 0.9rem;
+    }
+
+
+    /* Profile */
+
+    .profile-image {
+        width: 150px;
+        height: 150px;
+        border-width: 4px;
+    }
+
+
+    /* Sections */
+
+    section {
+        padding: 20px;
+        border-radius: 14px;
+    }
+
+    section h2 {
+        font-size: 1.3rem;
+        padding-left: 10px;
+        border-left-width: 4px;
+    }
+
+
+    /* Certificate */
+
+    .certificate-card img {
+        height: 200px;
+    }
+
+    .certificate-card h3 {
+        font-size: 1rem;
+    }
+
+
+    /* Songs */
+
+    .song-card > img {
+        height: 210px;
+    }
+
+    .song-info {
+        padding: 16px;
+    }
+
+    .song-info h3 {
+        font-size: 1rem;
+    }
+
+
+    /* Hobbies */
+
+    .hobby-card {
+        padding: 25px 18px;
+    }
+
+    .hobby-icon {
+        font-size: 2.5rem;
+    }
+
+
+    /* Contact Mobile Detail */
+
+    .contact-card {
+        padding: 14px 16px;
+    }
+
+    .contact-value {
+        font-size: 0.88rem;
+    }
+
+
+    /* Footer */
+
+    footer {
+        font-size: 0.8rem;
+    }
+}
